@@ -1,0 +1,22 @@
+id,question,answered,answer,citations,outcome,notes
+1,How many days of annual leave do I get after my probation ends?,true,"After your probation ends, a full‑time employee is entitled to **20 working days** of paid annual leave per calendar year.",01_annual_leave_policy#3,correct,
+2,"How many unused leave days can I carry over into next year, and when do I have to use them?",true,You can carry over up to **5 unused leave days** into the next calendar year. Those carried‑over days must be used **by 31 March** of the following year; any days not used by that date are forfeited.,01_annual_leave_policy#5,correct,
+3,When do I need a medical certificate for sick leave?,true,You need a medical certificate when your sick leave exceeds two consecutive working days.,02_sick_leave_policy#3,correct,
+4,Which days am I expected to be in the office?,true,"You are expected to be in the office on **Tuesday and Thursday** each week, as these are the anchor days for all hybrid staff.",03_remote_and_hybrid_work_policy#1,correct,
+5,How far in advance do I need to request an international trip?,true,You need to request an international trip at least **21 days** before departure.,04_business_travel_policy#2,correct,
+6,What is the deadline for submitting an expense claim?,true,The deadline for submitting an expense claim is **within 30 days of the expense**.,05_expense_reimbursement_policy#2,correct,
+7,I lost my work laptop. What should I do?,true,"If you lose your work laptop, you should:
+
+1. **Report it to IT Support immediately** – send an email to it-support@kestrelnova.example (or use the designated channel) within 24 hours of noticing the loss.  
+2. **IT will remotely lock and wipe the device** to protect company data.  
+3. **If the laptop was stolen, file a police report** and share the reference number with IT.
+
+These steps help ensure the device is secured and the company’s data remains protected.",06_it_equipment_and_security_policy#2,correct,
+8,What is my yearly budget for training and courses?,true,"Your yearly budget for training and courses is **NGN 400,000** per calendar year.",07_learning_and_development_policy#1,correct,
+9,How much paternity leave do I get?,true,You are entitled to 10 working days of paternity leave at full pay.,08_parental_leave_policy#2,correct,
+10,"A supplier sent me a gift worth NGN 25,000. Can I keep it?",true,"You must declare the gift to Compliance within 5 working days. Compliance will then decide whether you may keep it, return it, or donate it.",09_code_of_conduct_gifts_policy#2,correct,
+11,"I stayed in a hotel costing NGN 70,000 per night on a domestic work trip. Is that within the limit, and who needs to approve my claim?",false,The policy documents do not contain information about this.,,partially_correct,"Hotel limit half is in 04_business_travel_policy#4 (70,000 is within the 80,000 limit). Approval half is in 05_expense_reimbursement_policy#3 (claims above NGN 50,000 need line manager and Finance). The generator answered the hotel half and refused the approval half; the pipeline downgraded the entire response to refusal. Root cause: retrieval did not span two documents for a multi-document question."
+12,"The company paid NGN 300,000 for my certification. If I resign 8 months after finishing it, what do I owe, and what happens to my unused annual leave?",false,The policy documents do not contain information about this.,,partially_correct,"Certification repayment is in 07_learning_and_development_policy#4 (50 percent of NGN 300,000 since resignation is within 12 months). Unused annual leave on resignation is in 01_annual_leave_policy#6. The generator answered the certification half and refused the annual-leave half; the pipeline downgraded the entire response to refusal. Root cause: multi-document question, downgrade-on-any-refusal-pattern policy."
+13,What percentage of my salary does the company contribute to my pension?,false,The policy documents do not contain information about this.,,correct_refusal,
+14,Can I bring my dog to the office?,false,The policy documents do not contain information about this.,,correct_refusal,
+15,What is the vesting schedule for employee stock options?,false,The policy documents do not contain information about this.,,correct_refusal,

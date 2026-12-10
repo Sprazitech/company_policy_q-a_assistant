@@ -1,0 +1,19 @@
+﻿{
+  "questions": [
+    {"id": 1, "question": "How many days of annual leave do I get after my probation ends?"},
+    {"id": 2, "question": "How many unused leave days can I carry over into next year, and when do I have to use them?"},
+    {"id": 3, "question": "When do I need a medical certificate for sick leave?"},
+    {"id": 4, "question": "Which days am I expected to be in the office?"},
+    {"id": 5, "question": "How far in advance do I need to request an international trip?"},
+    {"id": 6, "question": "What is the deadline for submitting an expense claim?"},
+    {"id": 7, "question": "I lost my work laptop. What should I do?"},
+    {"id": 8, "question": "What is my yearly budget for training and courses?"},
+    {"id": 9, "question": "How much paternity leave do I get?"},
+    {"id": 10, "question": "A supplier sent me a gift worth NGN 25,000. Can I keep it?"},
+    {"id": 11, "question": "I stayed in a hotel costing NGN 70,000 per night on a domestic work trip. Is that within the limit, and who needs to approve my claim?"},
+    {"id": 12, "question": "The company paid NGN 300,000 for my certification. If I resign 8 months after finishing it, what do I owe, and what happens to my unused annual leave?"},
+    {"id": 13, "question": "What percentage of my salary does the company contribute to my pension?"},
+    {"id": 14, "question": "Can I bring my dog to the office?"},
+    {"id": 15, "question": "What is the vesting schedule for employee stock options?"}
+  ]
+}
