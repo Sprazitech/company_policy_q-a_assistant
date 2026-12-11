@@ -244,5 +244,5 @@ Both failures are the cost of the "refuse on any mixed answer+refusal" policy, w
 
 https://drive.google.com/file/d/1ff9CQphu-gX_FjBsqiSuoJTZ3AVocROf/view?usp=sharing
 
-A 2-4 minutes walkthrough of the assistant can be found in the link above.
+A 2-4 minute walkthrough of the assistant can be found in the link above.
 It demonstrates starting the server, querying the API for a cited answer, and triggering a refusal.
