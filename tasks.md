@@ -4,7 +4,7 @@ Ordered checklist. Do not start a later task’s behavior until the tasks it cal
 
 Requirements: `.kiro/specs/company-policy-qa/requirements.md`. Design: `.kiro/specs/company-policy-qa/design.md`. Where this list is more specific than the design (delete-then-insert per document, CORS limited to localhost, startup warning if Chroma is empty, `embed` takes `list[str]`), this list wins.
 
-## T-01
+### T-01
 
 - **Description:** Environment loader. Fail fast when `GROQ_API_KEY` is missing or blank. Never log the key.
 - **Files:** `app/core/config.py`
