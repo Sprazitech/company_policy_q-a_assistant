@@ -6,3 +6,4 @@ __pycache__/
 storage/chroma/*
 !storage/chroma/.gitkeep
 uvicorn.log
+*.mp4

@@ -238,3 +238,11 @@ Both failures are the cost of the "refuse on any mixed answer+refusal" policy, w
 | `CHROMA_PATH` | `storage/chroma` | Directory for the persistent Chroma database. |
 | `COLLECTION_NAME` | `policies` | Chroma collection that stores policy chunks. |
 | `MAX_QUESTION_LENGTH` | `1000` | Maximum question length. The `/ask` route enforces 1–1000 characters. |
+
+
+## Demo Video 
+
+https://drive.google.com/file/d/1ff9CQphu-gX_FjBsqiSuoJTZ3AVocROf/view?usp=sharing
+
+A 2-4 minutes walkthrough of the assistant can be found in the link above.
+It demonstrates starting the server, querying the API for a cited answer, and triggering a refusal.
