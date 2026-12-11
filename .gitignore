@@ -7,3 +7,4 @@ storage/chroma/*
 !storage/chroma/.gitkeep
 uvicorn.log
 *.mp4
+.kiro/
